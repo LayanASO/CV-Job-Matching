@@ -59,10 +59,5 @@ The notebook also writes its results to `project_runs/`: `results.json`, `data_a
 
 This project uses the dataset and model above, together with scikit-learn, sentence-transformers, transformers, PyTorch, pandas, NumPy and SciPy.
 
-Claude (Anthropic), an AI assistant, contributed in five ways; the team checked its decisions:
+Claude (Anthropic), an AI assistant for general help.
 
-- fixed the notebook code;
-- drafted the skill lexicon;
-- acted as skill reviewer 1;
-- settled reviewer disagreements using the written review rules;
-- helped draft the report.
